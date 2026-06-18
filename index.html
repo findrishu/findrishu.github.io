@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>findrishu - Cybersecurity Learner & Builder</title>
+  <meta name="description" content="Personal portfolio of findrishu, a cybersecurity learner, ethical hacking student, and digital builder.">
+  <link rel="stylesheet" href="style.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Fira+Code:wght@400;500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Grain overlay for that paper/vintage feel -->
+  <div class="grain-overlay"></div>
+
+  <div class="browser-window">
+    <header class="browser-header">
+      <div class="mac-dots">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+      </div>
+      <div class="address-bar">
+        <span class="lock-icon">🔒</span>
+        http://findrishu.local
+      </div>
+      <div class="browser-actions">
+        <span>←</span>
+        <span>→</span>
+        <div class="theme-dropdown-container">
+          <span class="theme-trigger" id="themeBtn" title="change theme">★</span>
+          <div class="theme-dropdown" id="themeDropdown">
+            <button class="theme-option" data-set-theme="paper-pink"><span class="dot" style="background:#ff69b4"></span> Paper Pink</button>
+            <button class="theme-option" data-set-theme="lavender-cloud"><span class="dot" style="background:#c8b6e3"></span> Lavender Cloud</button>
+            <button class="theme-option" data-set-theme="peach-diary"><span class="dot" style="background:#ffc2a1"></span> Peach Diary</button>
+            <button class="theme-option" data-set-theme="mint-notebook"><span class="dot" style="background:#a1e0bd"></span> Mint Notebook</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="browser-content">
+      <!-- Navigation as stickers -->
+      <nav class="top-nav">
+        <a href="#home" class="sticker-tab tab-home">HOME</a>
+        <a href="#about" class="sticker-tab tab-about">ABOUT</a>
+        <a href="#projects" class="sticker-tab tab-projects">PROJECTS</a>
+        <a href="#skills" class="sticker-tab tab-skills">SKILLS</a>
+        <a href="#notes" class="sticker-tab tab-notes">NOTES</a>
+        <a href="#links" class="sticker-tab tab-links">LINKS</a>
+      </nav>
+
+      <section id="home" class="hero-section">
+        
+        <div class="logo-area floating">
+          <h1 class="logo-text">findrishu</h1>
+          <svg class="doodle-underline" viewBox="0 0 100 10" preserveAspectRatio="none">
+            <path d="M0 5 Q 50 10 100 2" stroke="#ff1493" stroke-width="3" fill="none" stroke-linecap="round"/>
+          </svg>
+          <div class="doodle-star">★</div>
+          <div class="timestamp terminal-text">
+            >> <span id="current-time">11:47 PM</span><br>
+            >> <span id="current-date">May 28, 2025</span>_
+          </div>
+        </div>
+
+        <div class="center-hero">
+          <h2 class="welcome-text">welcome to my <span class="highlight-pink">homepage</span></h2>
+          <div class="portrait-container">
+            <img src="assets/PFP.png" alt="Rahul Sharma PFP" class="profile-photo" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'320\' height=\'420\' viewBox=\'0 0 320 420\'%3E%3Crect width=\'320\' height=\'420\' fill=\'%23eaeaea\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'sans-serif\' font-size=\'24\' fill=\'%23999\'%3ERahul Sharma PFP%3C/text%3E%3C/svg%3E'">
+            <div class="tape top-left"></div>
+            <div class="tape bottom-right"></div>
+          </div>
+        </div>
+
+        <div class="left-skills floating-slow">
+          <ul class="star-list">
+            <li>cybersecurity learner</li>
+            <li>ethical hacking</li>
+            <li>CEH learner</li>
+            <li>web pentesting</li>
+            <li>Kali Linux</li>
+            <li>Nmap</li>
+            <li>Burp Suite</li>
+            <li>OWASP Top 10</li>
+            <li>Linux basics</li>
+            <li>networking</li>
+          </ul>
+        </div>
+
+        <div class="right-skills floating">
+          <ul class="star-list">
+            <li>C programming</li>
+            <li>Python</li>
+            <li>HTML / CSS / JavaScript</li>
+            <li>GitHub builder</li>
+            <li>DorkForge</li>
+            <li>CEH Playbook</li>
+            <li>security notes</li>
+            <li>OSINT learner</li>
+            <li>digital creator</li>
+            <li>Photoshop / design</li>
+            <li>YouTube learning journey</li>
+            <li>Ctrl Alt Delulu</li>
+          </ul>
+        </div>
+
+        <!-- Terminal Widgets -->
+        <div class="widget term-widget-1">
+          <div class="term-header">terminal.exe</div>
+          <div class="term-body terminal-text">
+            <p><span class="prompt">&gt;</span> whoami</p>
+            <p class="output">findrishu</p>
+            <br>
+            <p><span class="prompt">&gt;</span> whatido</p>
+            <p class="output">learn . build . break . repeat</p>
+            <br>
+            <p><span class="prompt">&gt;</span> goal</p>
+            <p class="output">from student to<br>security analyst</p>
+          </div>
+        </div>
+
+        <div class="widget access-widget floating-slow">
+          <div class="term-header">access_granted.exe</div>
+          <div class="term-body terminal-text green-text">
+            <h3>ACCESS GRANTED</h3>
+            <p>user: findrishu</p>
+            <p>role: learner &amp; builder</p>
+            <p>status: getting better<br>every day</p>
+            <div class="progress-bar-container">
+              <div class="progress-bar" style="width: 100%"></div>
+            </div>
+            <p class="progress-text">100%</p>
+          </div>
+        </div>
+
+        <div class="widget curl-widget floating">
+          <div class="term-body terminal-text">
+            <p><span class="prompt">$</span> curl https://findrishu.local/about</p>
+            <br>
+            <p class="output">&gt; passionate about cybersecurity</p>
+            <p class="output">&gt; building useful things</p>
+            <p class="output">&gt; learning every day</p>
+            <p class="output">&gt; sharing the journey</p>
+            <p class="prompt">&gt;&gt;&gt; <span class="blinking-cursor">_</span></p>
+          </div>
+        </div>
+
+        <!-- Random Notes / Stickers -->
+        <div class="note-sticker note-1">Linux • Networking • Web Security</div>
+        <div class="note-sticker note-2">stay curious<br>keep hacking<br>keep building</div>
+        <div class="note-sticker note-3">CEH notes<br>in progress</div>
+        <div class="note-sticker note-4">from student<br>to security analyst</div>
+        <div class="note-sticker note-5">learning<br>in public</div>
+        <div class="note-sticker note-6">live projects<br>deployed on<br>GitHub Pages</div>
+        <div class="note-sticker note-7 warning-note">WARNING: Overthinking is the real vulnerability.</div>
+        <div class="note-sticker note-8">github: findrishu</div>
+        <div class="note-sticker note-9">localhost:8080</div>
+        <div class="note-sticker note-10">you &gt;&gt; future version of you</div>
+
+      </section>
+
+      <!-- Scrollable content sections below -->
+      <section id="about" class="content-section">
+        <h2 class="section-title">About Me</h2>
+        <div class="section-card dashed-border">
+          <p>I’m <strong>Rahul Sharma</strong>, a cybersecurity learner and developer building projects in public. I’m focused on ethical hacking, web security, Linux, networking, and practical security tools.</p>
+        </div>
+      </section>
+
+      <section id="skills" class="content-section">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group sticker-card bg-cyan">
+            <h3>Cybersecurity</h3>
+            <p>Ethical Hacking, CEH, Web Pentesting, OWASP Top 10, OSINT</p>
+          </div>
+          <div class="skill-group sticker-card bg-yellow">
+            <h3>Tools</h3>
+            <p>Kali Linux, Nmap, Burp Suite, GitHub</p>
+          </div>
+          <div class="skill-group sticker-card bg-pink">
+            <h3>Development</h3>
+            <p>HTML, CSS, JavaScript, Python, C Programming</p>
+          </div>
+          <div class="skill-group sticker-card bg-purple">
+            <h3>Creative</h3>
+            <p>Photoshop, Design, Content Creation</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="content-section">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card tape-top">
+            <div class="tape"></div>
+            <h3>DorkForge <span class="doodle-star">★</span></h3>
+            <p>Ethical Google Dork Prompt Builder for safe security learning, OSINT practice, and cybersecurity research.</p>
+            <p class="skill-tags">Cybersecurity • Google Dorking • OSINT • Web Security</p>
+            <div class="project-buttons">
+              <a href="https://findrishu.github.io/DorkForge-Google-Dorking-Project/" target="_blank" rel="noopener noreferrer" class="project-btn">View Live Project ↗</a>
+              <a href="mailto:rahulsharma82972@gmail.com?subject=Source%20Code%20Request%20-%20Portfolio%20Project&body=Hi%20Rahul,%20I%20want%20to%20request%20access%20to%20the%20source%20code%20for%20your%20project." class="project-btn source-btn">Request Source 🔒</a>
+            </div>
+          </div>
+          <div class="project-card tape-top">
+            <div class="tape"></div>
+            <h3>IntegratedX OSINTFusion <span class="doodle-star">★</span></h3>
+            <p>An OSINT fusion project for collecting, organizing, and exploring open-source intelligence workflows.</p>
+            <p class="skill-tags">OSINT • Investigation • Security Research • Tools</p>
+            <div class="project-buttons">
+              <a href="https://findrishu.github.io/IntegratedX-OSINTFusion/" target="_blank" rel="noopener noreferrer" class="project-btn">View Live Project ↗</a>
+              <a href="mailto:rahulsharma82972@gmail.com?subject=Source%20Code%20Request%20-%20Portfolio%20Project&body=Hi%20Rahul,%20I%20want%20to%20request%20access%20to%20the%20source%20code%20for%20your%20project." class="project-btn source-btn">Request Source 🔒</a>
+            </div>
+          </div>
+          <div class="project-card tape-top">
+            <div class="tape"></div>
+            <h3>Interactive Vinyl Player <span class="doodle-star">★</span></h3>
+            <p>A creative browser-based vinyl music player with interactive UI and smooth animations.</p>
+            <p class="skill-tags">HTML • CSS • JavaScript • Creative UI</p>
+            <div class="project-buttons">
+              <a href="https://findrishu.github.io/interactive-vinyl-player/" target="_blank" rel="noopener noreferrer" class="project-btn">View Live Project ↗</a>
+              <a href="mailto:rahulsharma82972@gmail.com?subject=Source%20Code%20Request%20-%20Portfolio%20Project&body=Hi%20Rahul,%20I%20want%20to%20request%20access%20to%20the%20source%20code%20for%20your%20project." class="project-btn source-btn">Request Source 🔒</a>
+            </div>
+          </div>
+          <div class="project-card tape-top">
+            <div class="tape"></div>
+            <h3>CEH Networking Linux Playbook <span class="doodle-star">★</span></h3>
+            <p>My CEH learning playbook covering networking, Linux basics, ethical hacking notes, and practical cybersecurity fundamentals.</p>
+            <p class="skill-tags">CEH • Networking • Linux • Ethical Hacking</p>
+            <div class="project-buttons">
+              <a href="https://findrishu.github.io/CEH-Networking-Linux-Playbook/" target="_blank" rel="noopener noreferrer" class="project-btn">View Live Project ↗</a>
+              <a href="mailto:rahulsharma82972@gmail.com?subject=Source%20Code%20Request%20-%20Portfolio%20Project&body=Hi%20Rahul,%20I%20want%20to%20request%20access%20to%20the%20source%20code%20for%20your%20project." class="project-btn source-btn">Request Source 🔒</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="notes" class="content-section">
+        <h2 class="section-title">Notes</h2>
+        <div class="notes-grid">
+          <div class="notebook-card">Learning Kali Linux basics</div>
+          <div class="notebook-card">Practicing Nmap scanning</div>
+          <div class="notebook-card">Understanding OWASP Top 10</div>
+          <div class="notebook-card">Building security projects</div>
+          <div class="notebook-card">Documenting everything on GitHub</div>
+        </div>
+      </section>
+
+      <section id="links" class="content-section">
+        <h2 class="section-title">Links</h2>
+        <div class="links-container">
+          <a href="https://github.com/findrishu" target="_blank" rel="noopener noreferrer" class="link-btn github-btn">💻 GitHub</a>
+          <a href="https://www.instagram.com/rahull.creates/" target="_blank" rel="noopener noreferrer" class="link-btn instagram-btn">📸 Instagram</a>
+          <a href="https://www.linkedin.com/in/rahul-sharma-b6014b38a/" target="_blank" rel="noopener noreferrer" class="link-btn linkedin-btn">👔 LinkedIn</a>
+          <a href="mailto:rahulsharma82972@gmail.com" class="link-btn email-btn">✉️ Email</a>
+          <a href="https://discord.com/users/YOUR_DISCORD_USER_ID" target="_blank" rel="noopener noreferrer" class="link-btn discord-profile-btn">🎮 Discord</a>
+          <a href="https://discord.gg/3AU43EVBJX" target="_blank" rel="noopener noreferrer" class="link-btn discord-server-btn">💬 Discord Server</a>
+        </div>
+      </section>
+      
+      <footer class="site-footer">
+        <p>built by findrishu. designed for the internet.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="script.min.js"></script>
+</body>
+</html>
