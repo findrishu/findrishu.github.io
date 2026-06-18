@@ -691,15 +691,29 @@ body {
 @media (max-width: 600px) {
   body { padding: 0; }
   .browser-window { border-width: 0; border-radius: 0; }
-  .browser-header { padding: 10px; }
-  .address-bar { min-width: auto; width: 60%; font-size: 0.8rem; }
-  .browser-actions span:not(:last-child) { display: none; }
+  .browser-header { padding: 10px 15px; }
+  .address-bar { min-width: auto; width: 65%; font-size: 0.8rem; padding: 6px 15px; }
+  .browser-actions > span { display: none; }
+  .theme-dropdown { right: 0; }
   
   .welcome-text { font-size: 2rem; }
   .profile-photo { width: 100%; height: auto; }
-  .logo-text { font-size: 3.5rem; }
+  .logo-text { font-size: 3rem; }
+  .doodle-underline { width: 150px; }
   
-  .skills-grid, .projects-grid { grid-template-columns: 1fr; }
-  .links-container { flex-direction: column; }
-  .link-btn { text-align: center; }
+  .skills-grid, .projects-grid { grid-template-columns: 1fr; gap: 20px; }
+  .links-container { flex-direction: column; gap: 15px; }
+  .link-btn { text-align: center; padding: 12px 20px; font-size: 1.5rem; }
+  
+  .content-section { padding: 40px 15px; }
+  .section-title { font-size: 2.4rem; margin-bottom: 25px; }
+  
+  .project-card { padding: 30px 15px 20px; }
+  .project-btn { font-size: 0.85rem; padding: 8px 14px; }
+  
+  .term-header { font-size: 0.75rem; }
+  .term-header::before { margin-right: 20px; }
+  .terminal-text { font-size: 0.85rem; word-break: break-word; }
+  
+  .site-footer { font-size: 1.1rem; padding: 30px 15px; }
 }
